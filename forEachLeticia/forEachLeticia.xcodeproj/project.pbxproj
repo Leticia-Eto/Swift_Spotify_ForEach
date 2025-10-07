@@ -1,0 +1,594 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DC3545802E954B2100577474 /* forEachLeticiaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC35457F2E954B2100577474 /* forEachLeticiaApp.swift */; };
+		DC3545822E954B2100577474 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC3545812E954B2100577474 /* ContentView.swift */; };
+		DC3545842E954B2300577474 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DC3545832E954B2300577474 /* Assets.xcassets */; };
+		DC3545872E954B2300577474 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DC3545862E954B2300577474 /* Preview Assets.xcassets */; };
+		DC3545912E954B2300577474 /* forEachLeticiaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC3545902E954B2300577474 /* forEachLeticiaTests.swift */; };
+		DC35459B2E954B2300577474 /* forEachLeticiaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC35459A2E954B2300577474 /* forEachLeticiaUITests.swift */; };
+		DC35459D2E954B2300577474 /* forEachLeticiaUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC35459C2E954B2300577474 /* forEachLeticiaUITestsLaunchTests.swift */; };
+		DC3545AA2E954B8E00577474 /* MusicData.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC3545A92E954B8E00577474 /* MusicData.swift */; };
+		DC3545AC2E954BD600577474 /* MusicCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC3545AB2E954BD600577474 /* MusicCard.swift */; };
+		DC3545AE2E95548200577474 /* GridExample.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC3545AD2E95548200577474 /* GridExample.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DC35458D2E954B2300577474 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DC3545742E954B2100577474 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DC35457B2E954B2100577474;
+			remoteInfo = forEachLeticia;
+		};
+		DC3545972E954B2300577474 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DC3545742E954B2100577474 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DC35457B2E954B2100577474;
+			remoteInfo = forEachLeticia;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DC35457C2E954B2100577474 /* forEachLeticia.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = forEachLeticia.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC35457F2E954B2100577474 /* forEachLeticiaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = forEachLeticiaApp.swift; sourceTree = "<group>"; };
+		DC3545812E954B2100577474 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DC3545832E954B2300577474 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DC3545862E954B2300577474 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		DC35458C2E954B2300577474 /* forEachLeticiaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = forEachLeticiaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC3545902E954B2300577474 /* forEachLeticiaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = forEachLeticiaTests.swift; sourceTree = "<group>"; };
+		DC3545962E954B2300577474 /* forEachLeticiaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = forEachLeticiaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC35459A2E954B2300577474 /* forEachLeticiaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = forEachLeticiaUITests.swift; sourceTree = "<group>"; };
+		DC35459C2E954B2300577474 /* forEachLeticiaUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = forEachLeticiaUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		DC3545A92E954B8E00577474 /* MusicData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicData.swift; sourceTree = "<group>"; };
+		DC3545AB2E954BD600577474 /* MusicCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicCard.swift; sourceTree = "<group>"; };
+		DC3545AD2E95548200577474 /* GridExample.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridExample.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DC3545792E954B2100577474 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC3545892E954B2300577474 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC3545932E954B2300577474 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DC3545732E954B2100577474 = {
+			isa = PBXGroup;
+			children = (
+				DC35457E2E954B2100577474 /* forEachLeticia */,
+				DC35458F2E954B2300577474 /* forEachLeticiaTests */,
+				DC3545992E954B2300577474 /* forEachLeticiaUITests */,
+				DC35457D2E954B2100577474 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DC35457D2E954B2100577474 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DC35457C2E954B2100577474 /* forEachLeticia.app */,
+				DC35458C2E954B2300577474 /* forEachLeticiaTests.xctest */,
+				DC3545962E954B2300577474 /* forEachLeticiaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DC35457E2E954B2100577474 /* forEachLeticia */ = {
+			isa = PBXGroup;
+			children = (
+				DC35457F2E954B2100577474 /* forEachLeticiaApp.swift */,
+				DC3545812E954B2100577474 /* ContentView.swift */,
+				DC3545832E954B2300577474 /* Assets.xcassets */,
+				DC3545852E954B2300577474 /* Preview Content */,
+				DC3545A92E954B8E00577474 /* MusicData.swift */,
+				DC3545AB2E954BD600577474 /* MusicCard.swift */,
+				DC3545AD2E95548200577474 /* GridExample.swift */,
+			);
+			path = forEachLeticia;
+			sourceTree = "<group>";
+		};
+		DC3545852E954B2300577474 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				DC3545862E954B2300577474 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		DC35458F2E954B2300577474 /* forEachLeticiaTests */ = {
+			isa = PBXGroup;
+			children = (
+				DC3545902E954B2300577474 /* forEachLeticiaTests.swift */,
+			);
+			path = forEachLeticiaTests;
+			sourceTree = "<group>";
+		};
+		DC3545992E954B2300577474 /* forEachLeticiaUITests */ = {
+			isa = PBXGroup;
+			children = (
+				DC35459A2E954B2300577474 /* forEachLeticiaUITests.swift */,
+				DC35459C2E954B2300577474 /* forEachLeticiaUITestsLaunchTests.swift */,
+			);
+			path = forEachLeticiaUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DC35457B2E954B2100577474 /* forEachLeticia */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC3545A02E954B2300577474 /* Build configuration list for PBXNativeTarget "forEachLeticia" */;
+			buildPhases = (
+				DC3545782E954B2100577474 /* Sources */,
+				DC3545792E954B2100577474 /* Frameworks */,
+				DC35457A2E954B2100577474 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = forEachLeticia;
+			productName = forEachLeticia;
+			productReference = DC35457C2E954B2100577474 /* forEachLeticia.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DC35458B2E954B2300577474 /* forEachLeticiaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC3545A32E954B2300577474 /* Build configuration list for PBXNativeTarget "forEachLeticiaTests" */;
+			buildPhases = (
+				DC3545882E954B2300577474 /* Sources */,
+				DC3545892E954B2300577474 /* Frameworks */,
+				DC35458A2E954B2300577474 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DC35458E2E954B2300577474 /* PBXTargetDependency */,
+			);
+			name = forEachLeticiaTests;
+			productName = forEachLeticiaTests;
+			productReference = DC35458C2E954B2300577474 /* forEachLeticiaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DC3545952E954B2300577474 /* forEachLeticiaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC3545A62E954B2300577474 /* Build configuration list for PBXNativeTarget "forEachLeticiaUITests" */;
+			buildPhases = (
+				DC3545922E954B2300577474 /* Sources */,
+				DC3545932E954B2300577474 /* Frameworks */,
+				DC3545942E954B2300577474 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DC3545982E954B2300577474 /* PBXTargetDependency */,
+			);
+			name = forEachLeticiaUITests;
+			productName = forEachLeticiaUITests;
+			productReference = DC3545962E954B2300577474 /* forEachLeticiaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DC3545742E954B2100577474 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					DC35457B2E954B2100577474 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					DC35458B2E954B2300577474 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = DC35457B2E954B2100577474;
+					};
+					DC3545952E954B2300577474 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = DC35457B2E954B2100577474;
+					};
+				};
+			};
+			buildConfigurationList = DC3545772E954B2100577474 /* Build configuration list for PBXProject "forEachLeticia" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DC3545732E954B2100577474;
+			productRefGroup = DC35457D2E954B2100577474 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DC35457B2E954B2100577474 /* forEachLeticia */,
+				DC35458B2E954B2300577474 /* forEachLeticiaTests */,
+				DC3545952E954B2300577474 /* forEachLeticiaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DC35457A2E954B2100577474 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC3545872E954B2300577474 /* Preview Assets.xcassets in Resources */,
+				DC3545842E954B2300577474 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC35458A2E954B2300577474 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC3545942E954B2300577474 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DC3545782E954B2100577474 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC3545AA2E954B8E00577474 /* MusicData.swift in Sources */,
+				DC3545AC2E954BD600577474 /* MusicCard.swift in Sources */,
+				DC3545822E954B2100577474 /* ContentView.swift in Sources */,
+				DC3545802E954B2100577474 /* forEachLeticiaApp.swift in Sources */,
+				DC3545AE2E95548200577474 /* GridExample.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC3545882E954B2300577474 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC3545912E954B2300577474 /* forEachLeticiaTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC3545922E954B2300577474 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC35459B2E954B2300577474 /* forEachLeticiaUITests.swift in Sources */,
+				DC35459D2E954B2300577474 /* forEachLeticiaUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DC35458E2E954B2300577474 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DC35457B2E954B2100577474 /* forEachLeticia */;
+			targetProxy = DC35458D2E954B2300577474 /* PBXContainerItemProxy */;
+		};
+		DC3545982E954B2300577474 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DC35457B2E954B2100577474 /* forEachLeticia */;
+			targetProxy = DC3545972E954B2300577474 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DC35459E2E954B2300577474 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DC35459F2E954B2300577474 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DC3545A12E954B2300577474 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"forEachLeticia/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cotemig.forEachLeticia;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DC3545A22E954B2300577474 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"forEachLeticia/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cotemig.forEachLeticia;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DC3545A42E954B2300577474 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cotemig.forEachLeticiaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/forEachLeticia.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/forEachLeticia";
+			};
+			name = Debug;
+		};
+		DC3545A52E954B2300577474 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cotemig.forEachLeticiaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/forEachLeticia.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/forEachLeticia";
+			};
+			name = Release;
+		};
+		DC3545A72E954B2300577474 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cotemig.forEachLeticiaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = forEachLeticia;
+			};
+			name = Debug;
+		};
+		DC3545A82E954B2300577474 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cotemig.forEachLeticiaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = forEachLeticia;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DC3545772E954B2100577474 /* Build configuration list for PBXProject "forEachLeticia" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC35459E2E954B2300577474 /* Debug */,
+				DC35459F2E954B2300577474 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC3545A02E954B2300577474 /* Build configuration list for PBXNativeTarget "forEachLeticia" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC3545A12E954B2300577474 /* Debug */,
+				DC3545A22E954B2300577474 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC3545A32E954B2300577474 /* Build configuration list for PBXNativeTarget "forEachLeticiaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC3545A42E954B2300577474 /* Debug */,
+				DC3545A52E954B2300577474 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC3545A62E954B2300577474 /* Build configuration list for PBXNativeTarget "forEachLeticiaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC3545A72E954B2300577474 /* Debug */,
+				DC3545A82E954B2300577474 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DC3545742E954B2100577474 /* Project object */;
+}
